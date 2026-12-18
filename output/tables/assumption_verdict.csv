@@ -1,0 +1,7 @@
+"assumption","test","result"
+"Linearity","resettest + crPlots","edit"
+"Equal variance","bptest + ncvTest","edit"
+"Normality","QQ + Shapiro (n=5000)","edit"
+"Autocorrelation","dwtest","edit"
+"Multicollinearity","car::vif","edit"
+"Influential pts","Cook's D","edit"

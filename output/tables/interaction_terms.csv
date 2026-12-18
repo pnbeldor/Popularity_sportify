@@ -1,0 +1,8 @@
+"term","Chisq","df","p","decision"
+"danceability:mode_f",0.478,1,0.4895,"drop"
+"energy:mode_f",28.15,1,1.123e-07,"keep"
+"tempo:mode_f",65.182,1,6.828e-16,"keep"
+"danceability:energy",260.897,1,1.094e-58,"keep"
+"I(tempo^2)",1157.996,1,8.204e-254,"keep"
+"I(energy^2)",685.416,1,4.437e-151,"keep"
+"I(loudness^2)",43.619,1,3.99e-11,"keep"
